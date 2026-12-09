@@ -189,3 +189,32 @@ th.num, td.num, th.actions, td.actions {
     background: #FEE2E2; 
     color: #991B1B; 
 }
+
+/* 6. Les messages et la modale */
+.toasts { 
+    position: fixed; 
+    right: 20px; 
+    bottom: 20px; 
+    display: grid; 
+    gap: 8px; }
+.toast { 
+    padding: 10px 16px; 
+    border-radius: 8px; 
+    background: var(--ink); 
+    color: #fff; 
+}
+.toast--succes { 
+    border-left: 4px solid var(--success); 
+}
+.toast--erreur { 
+    border-left: 4px solid var(--danger); 
+}
+.modale {
+  width: min(480px, 92vw);
+  padding: 20px;
+  border: none;
+  border-radius: 12px;
+}
+.modale::backdrop { 
+    background: rgba(15, 23, 42, 0.5); 
+}
