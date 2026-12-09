@@ -128,3 +128,32 @@ button:disabled {
     color: var(--danger); 
     border-color: #FECACA; 
 }
+
+/* 4. Les formulaires (Cartes et Champs à remplir, avec les erreurs écrites en rouge */
+.carte {
+  background: #fff;
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+label { 
+    display: block; 
+    margin-top: 12px; 
+    font-weight: 600; 
+}
+input, select, textarea {
+  width: 100%;
+  padding: 8px 12px;
+  font: inherit;
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+}
+.erreur { 
+    margin: 4px 0; 
+    color: var(--danger); 
+    font-size: 12px; 
+}
