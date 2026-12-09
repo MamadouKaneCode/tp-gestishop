@@ -1,0 +1,1 @@
+export const afficherProduits = (conteneur) => { conteneur.innerHTML = "<h1>Produits</h1>"; };

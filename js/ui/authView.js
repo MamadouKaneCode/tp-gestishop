@@ -43,3 +43,5 @@ const brancherInscription = (form) => {
     }
   });
 };
+export const afficherConnexion = (conteneur) => { conteneur.innerHTML = "<h1>Connexion</h1>"; };
+export const afficherInscription = (conteneur) => { conteneur.innerHTML = "<h1>Inscription</h1>"; };

@@ -24,7 +24,6 @@ const naviguer = () => {
     location.hash = "#/produits";
     return;
   }
-
   if (session && ["#/connexion", "#/inscription"].includes(hash)) {
     location.hash = "#/produits";
     return;
@@ -34,15 +33,12 @@ const naviguer = () => {
   routes[hash](document.querySelector("#app"), session);
 };
 
-// Le bouton est recréé à chaque rendu : la délégation conserve un seul écouteur.
+// Délégation : le bouton Déconnexion est recréé à chaque rendu de la navbar
 document.querySelector("#nav-compte").addEventListener("click", ({ target }) => {
-  if (target.id !== "btn-deconnexion") {
-    return;
-  }
-
+  if (target.id !== "btn-deconnexion") return;
   deconnecter();
   location.hash = "#/produits";
-  naviguer(); // Force le rendu si le hash était déjà "#/produits".
+  naviguer(); // si le hash n'a pas changé, on force le rendu
 });
 
 window.addEventListener("hashchange", naviguer);
