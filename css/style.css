@@ -1,0 +1,39 @@
+/* 1. Les couleurs du sujet */
+:root {
+  --primary: #0F766E;
+  --primary-50: #F0FDFA;
+  --accent: #F59E0B;
+  --danger: #DC2626;
+  --success: #16A34A;
+  --ink: #0F172A;
+  --gris: #64748B;
+  --bordure: #E2E8F0;
+}
+
+* { 
+    box-sizing: border-box; 
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: #F8FAFC;
+}
+
+h1 { 
+    font-size: 22px; 
+}
+
+.conteneur { 
+    max-width: 1000px; 
+    margin: 0 auto; 
+    padding: 24px; 
+}
+
+:focus-visible { 
+    outline: 2px solid var(--primary); 
+    outline-offset: 2px; 
+}
