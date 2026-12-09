@@ -37,3 +37,56 @@ h1 {
     outline: 2px solid var(--primary); 
     outline-offset: 2px; 
 }
+
+/* 2. La barre de navigation
+   la barre du haut : le logo, les liens et le compte */
+header.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid var(--bordure);
+}
+.nav__logo, .nav.logo { 
+    font-size: 18px; 
+    color: var(--ink); 
+    text-decoration: none; 
+}
+.nav__logo strong, .nav.logo strong { 
+    color: var(--primary); 
+}
+#nav-liens { 
+    display: flex; 
+    gap: 8px; 
+}
+#nav-compte { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    margin-left: auto; 
+}
+.nav__lien {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: var(--gris);
+  font-weight: 600;
+  text-decoration: none;
+}
+.nav__lien--actif { 
+    background: var(--primary-50); 
+    color: var(--primary); 
+}
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
