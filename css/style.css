@@ -157,3 +157,35 @@ input, select, textarea {
     color: var(--danger); 
     font-size: 12px; 
 }
+
+/* 5. Le tableau (le tableau des produits et les petites étiquettes (badges)) */
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    background: #fff; 
+}
+th, td { 
+    padding: 10px 12px; 
+    text-align: left; 
+    border-bottom: 1px solid var(--bordure); 
+}
+th { 
+    color: var(--gris); 
+    font-size: 12px; 
+}
+th.num, td.num, th.actions, td.actions {
+     text-align: right; 
+    }
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: var(--primary-50);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge--danger { 
+    background: #FEE2E2; 
+    color: #991B1B; 
+}
