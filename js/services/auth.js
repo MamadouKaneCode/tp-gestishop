@@ -51,18 +51,6 @@ export const connecter = (email, motDePasse) => {
     const { motDePasse: mdp, ...session } = utilisateur;
 
     // 4. Enregistrer la session puis la retourner
-
-    const emailNormalise = email.trim().toLowerCase();
-    const users = lire(KEYS.USERS);
-    const utilisateur = users.find((u) => u.email === emailNormalise && u.motDePasse === motDePasse);
-
-    if (!utilisateur) {
-        throw new Error("Email ou mot de passe incorrect.");
-    }
-
-    // Retirer le mot de passe grâce au REST :
-    const { motDePasse: mdp, ...session } = utilisateur;
-
     ecrire(KEYS.SESSION, session);
     return session;
 };
